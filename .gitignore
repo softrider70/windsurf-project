@@ -1,0 +1,18 @@
+# WiFi-Konfigurationsdatei - soll nicht ins Repository
+wifi_config.h
+
+# IDE-Dateien
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build-Artefakte
+*.o
+*.elf
+*.bin
+*.hex
+
+# Temporäre Dateien
+*.tmp
+*.temp
